@@ -1,3 +1,9 @@
 import express from 'express';
 
 const app = express();
+app.post('/login',(req,res)=>{
+    res.json({message: 'Login path'})
+})
+app.listen(8000,()=>{
+    console.log('Server on 8000')
+})
