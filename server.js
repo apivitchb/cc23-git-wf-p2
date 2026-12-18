@@ -4,6 +4,8 @@ const app = express();
 app.post('/login',(req,res)=>{
     res.json({message: 'Login done'})
 })
+
+console.log('Nai')
 app.listen(8000,()=>{
     console.log('Server on 8000')
 })
